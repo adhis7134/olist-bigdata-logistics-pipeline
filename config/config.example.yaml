@@ -1,0 +1,17 @@
+﻿paths:
+  raw_local_dir: "data/raw"
+  sample_local_dir: "data/sample"
+  gold_local_dir: "data/gold"
+  hdfs_namenode: "hdfs://localhost:9000"
+  hdfs_raw_dir: "/olist/raw"
+  hdfs_silver_dir: "/olist/silver"
+
+mongodb:
+  uri: "mongodb://localhost:27017/"
+  database: "olist_logistics_db"
+  collection_reviews: "order_reviews"
+
+spark:
+  app_name: "OlistBigDataPipeline"
+  driver_memory: "4g"
+  shuffle_partitions: 8

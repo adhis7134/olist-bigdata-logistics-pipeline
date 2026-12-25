@@ -1,0 +1,29 @@
+﻿# Dataset mentah & output besar (jangan di-push ke GitHub)
+data/raw/*
+!data/raw/.gitkeep
+*.csv
+!data/sample/*.csv
+!data/gold/*.csv
+*.parquet
+
+# Konfigurasi lokal & kredensial
+.env
+config/config.yaml
+kaggle.json
+
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Spark & Hadoop artifacts lokal
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/

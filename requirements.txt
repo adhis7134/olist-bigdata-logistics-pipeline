@@ -1,0 +1,5 @@
+﻿findspark>=2.0.1
+pymongo>=4.6.0
+pyyaml>=6.0.1
+pandas>=2.0.0,<2.3.0
+numpy>=1.26.0,<2.0.0
