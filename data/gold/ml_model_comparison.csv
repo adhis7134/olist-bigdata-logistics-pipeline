@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,f1_late,precision_late,recall_late,accuracy,train_seconds
+GBTClassifier,0.8304,0.387,0.3019,0.1898,0.7369,0.7648,22.08
+RandomForest,0.7751,0.2521,0.2647,0.1646,0.6763,0.7408,6.9
+LogisticRegression,0.774,0.2893,0.2557,0.1579,0.6725,0.7298,8.81

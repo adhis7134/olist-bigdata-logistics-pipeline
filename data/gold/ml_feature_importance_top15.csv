@@ -1,0 +1,16 @@
+rank,feature,importance
+1,estimated_delivery_days,0.208229
+2,purchase_month,0.162911
+3,carrier_handover_days,0.144334
+4,seller_to_customer_km,0.092248
+5,customer_state_MG,0.045928
+6,customer_state_SP,0.039281
+7,is_same_state,0.034943
+8,customer_state_RJ,0.024118
+9,total_freight,0.021368
+10,total_weight_g,0.018365
+11,customer_state_PR,0.015214
+12,seller_state_SP,0.015125
+13,item_count,0.014818
+14,total_price,0.013682
+15,total_volume_cm3,0.012323

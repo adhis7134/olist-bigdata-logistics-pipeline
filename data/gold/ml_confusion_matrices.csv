@@ -1,0 +1,4 @@
+model,tn,fp,fn,tp
+LogisticRegression,13063,4732,432,887
+RandomForest,13267,4528,427,892
+GBTClassifier,13646,4149,347,972
