@@ -27,3 +27,6 @@ derby.log
 .DS_Store
 Thumbs.db
 .vscode/
+
+/olist_*.csv
+/product_category_name_translation.csv
