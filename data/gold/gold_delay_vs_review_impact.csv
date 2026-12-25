@@ -1,0 +1,7 @@
+delivery_timeliness_bucket,order_count,avg_review_score,low_rating_1_2_pct,comment_rate_pct
+1. Early (>7 hari),70929,4.32,8.94,41.51
+2. Early (1-7 hari),17234,4.2,10.21,39.59
+3. On Time (0 hari),1280,4.04,12.27,41.8
+4. Late (1-3 hari),1852,3.29,32.18,49.84
+5. Late (4-7 hari),1748,2.11,67.56,60.93
+6. Severe Late (>7 hari),2781,1.7,79.18,66.45
